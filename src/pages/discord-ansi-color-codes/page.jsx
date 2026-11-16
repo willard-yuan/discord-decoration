@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import Navbar from "@/components/Navbar.jsx";
 import Breadcrumb from "@/components/Breadcrumb.jsx";
 import Footer from "@/components/Footer.jsx";
+import { ExternalToolLink } from "@/components/ExternalToolLink.jsx";
 import { DISCORD_PALETTE, ESC, rgbToHex, wrapInCodeBlock } from "@/lib/ansi.js";
 
 /** SGR style codes Discord honours inside an `ansi` block. */
@@ -365,6 +366,14 @@ export default function DiscordAnsiColorCodes() {
                     Discord Font Generator
                   </a>{" "}
                   — Unicode text styles for when you want fancy lettering instead of colour.
+                </li>
+                <li>
+                  <ExternalToolLink
+                    id="ansi-timestamp"
+                    placement="ansi-related"
+                    className="text-primary hover:underline"
+                  />{" "}
+                  — turn a date into a live countdown timestamp, something a colour-code table cannot do.
                 </li>
               </ul>
             </Section>

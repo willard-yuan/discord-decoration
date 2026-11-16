@@ -35,6 +35,7 @@ import Hero from "@/components/Hero.jsx";
 import Footer from "@/components/Footer.jsx";
 import Breadcrumb from "@/components/Breadcrumb.jsx";
 import { useI18n } from "@/i18n/index.jsx";
+import { SisterSiteNote } from "@/components/ExternalToolLink.jsx";
 const HowToCreate = lazy(() => import("@/components/HowToCreate.jsx"));
 const Testimonials = lazy(() => import("@/components/Testimonials.jsx"));
 import AdBanner from "@/components/AdBanner.jsx";
@@ -809,6 +810,7 @@ const App = ({ ensureLoaded }) => {
         <Testimonials />
       </Suspense>
       <ToolFacts />
+      <SisterSiteNote />
       <Footer />
     </DecorationData.Provider>
     </AvatarData.Provider>

@@ -3,6 +3,7 @@ import { useEffect } from "preact/hooks";
 import Navbar from "@/components/Navbar.jsx";
 import Footer from "@/components/Footer.jsx";
 import Breadcrumb from "@/components/Breadcrumb.jsx";
+import { ExternalToolLink } from "@/components/ExternalToolLink.jsx";
 
 export default function DiscordFontBlog() {
   useEffect(() => {
@@ -349,6 +350,21 @@ export default function DiscordFontBlog() {
               Whether you're looking to emphasize important announcements, create eye-catching headers, or simply add some personality to your messages, these Discord font customization techniques will help you stand out in any server or conversation.
             </p>
           </section>
+
+          {/* Further reading: a sister site with deeper per-family coverage. */}
+          <aside className="mb-12 rounded-lg border border-purple-500/30 bg-purple-500/5 p-6">
+            <h2 className="text-xl font-semibold text-white mb-2">Going deeper into Unicode styles</h2>
+            <p className="text-gray-300 text-sm leading-relaxed">
+              This guide covers the basics. For the reason &ldquo;fonts&rdquo; are really
+              different Unicode code points, and for individual pages on bold, cursive,
+              gothic and other families, see the{" "}
+              <ExternalToolLink
+                id="font-family-guides"
+                placement="blog-font-aside"
+                className="text-purple-300 hover:underline"
+              />.
+            </p>
+          </aside>
 
           {/* Call to Action */}
           <section className="bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg p-8 text-center">
