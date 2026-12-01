@@ -371,6 +371,10 @@ async function main() {
   // other locales keep their published date. Drop an entry once crawlers have
   // re-fetched the page, otherwise its lastmod stays pinned to that date.
   const FORCE_LASTMOD = new Map([
+    ["en:/discord_avatar_decoration", "2026-12-01"],
+    ["/how-to-use", "2026-12-01"],
+    ["/blog/discord-avatar-decorations", "2026-12-01"],
+    ["/blog", "2026-12-01"],
     ["/changelog", "2026-10-10"],
     ["en:/", "2026-11-16"], // sister-site note added to the English home page
     ["/about-us", "2026-10-26"],

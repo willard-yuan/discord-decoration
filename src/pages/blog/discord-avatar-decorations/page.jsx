@@ -1,278 +1,54 @@
 import ArticleByline from "@/components/ArticleByline.jsx";
-import { useEffect } from "preact/hooks";
 import Navbar from "@/components/Navbar.jsx";
 import Footer from "@/components/Footer.jsx";
 import Breadcrumb from "@/components/Breadcrumb.jsx";
+import "../../guides/guide.css";
 
 export default function DiscordAvatarDecorationsArticle() {
-  useEffect(() => {
-
-    // Set meta description
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute('content', 'Create decorated avatar images for free; native Discord decorations and Nitro features remain separate. Learn how to get free Discord decorations with Discord Decoration.');
-    }
-
-    // Set meta robots
-    let metaRobots = document.querySelector('meta[name="robots"]');
-    if (!metaRobots) {
-      metaRobots = document.createElement('meta');
-      metaRobots.setAttribute('name', 'robots');
-      document.head.appendChild(metaRobots);
-    }
-    metaRobots.setAttribute('content', 'index, follow');
-
-    // Route metadata and structured data are managed centrally.
-  }, []);
-
-  return (
-    <div className="min-h-screen bg-surface-overlay">
-      <Navbar />
-
-      {/* Breadcrumb */}
-      <Breadcrumb title="How to Get Free Discord Avatar Decorations" />
-
-      <ArticleByline route="/blog/discord-avatar-decorations" />
-      {/* Hero Section */}
-      <div className="relative overflow-hidden bg-gradient-to-br from-surface-overlay via-surface-high to-surface-higher">
-        <div className="absolute inset-0 bg-gradient-to-br from-surface-high via-surface-higher to-surface-overlay">
-          <div className="absolute inset-0 bg-gradient-to-t from-surface-overlay/80 via-surface-high/40 to-transparent" />
-        </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-          <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold text-text-primary mb-6">
-              How to Get Free
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-400">
-                Discord Avatar Decorations
-              </span>
-            </h1>
-            <p className="text-xl text-text-secondary max-w-3xl mx-auto leading-relaxed">
-              Create decorated avatar images for free; native Discord decorations and Nitro features remain separate
-            </p>
-          </div>
-        </div>
-      </div>
-
-      {/* Main Content */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-
-        {/* Featured Image */}
-        <div className="mb-12">
-          <img
-            src="/discord-decoration-art.webp"
-            alt="Discord Decoration - Free Avatar Decorations"
-            className="w-full h-64 md:h-80 object-cover rounded-2xl border border-border-faint"
-          />
-        </div>
-
-        {/* Article Content */}
-        <article className="prose prose-lg max-w-none">
-
-          {/* Introduction */}
-          <div className="bg-surface-high/50 backdrop-blur-sm rounded-2xl p-8 mb-12 border border-border-faint">
-            <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              This guide explains how to combine an avatar and a decorative frame into an image. A composed image is different from a native Discord decoration attached to your account.
-            </p>
-            <p className="text-text-secondary text-lg leading-relaxed">
-              You can create a decorated avatar image for free with <a href="/" className="text-primary hover:text-primary/80 underline">Discord Decoration</a>, an image composition tool. It does not grant native Discord decorations or unlock Nitro features.
-            </p>
-          </div>
-
-          {/* The Problem Section */}
-          <div className="bg-surface-higher/50 backdrop-blur-sm rounded-2xl p-8 mb-12 border border-border-light">
-            <h2 className="text-3xl font-bold text-text-primary mb-6 flex items-center">
-              <span className="text-critical mr-3">⚠️</span>
-              The Problem with Discord's Premium Model
-            </h2>
-            <p className="text-text-secondary text-lg leading-relaxed">
-              Native decorations are managed separately in Discord. This tool adds a frame to the pixels of your avatar image. Animated avatar uploads require Nitro; export a still frame if your account cannot use an animated avatar.
-            </p>
-          </div>
-
-          {/* What Makes Special Section */}
-          <div className="bg-surface-high/50 backdrop-blur-sm rounded-2xl p-8 mb-12 border border-border-faint">
-            <h2 className="text-3xl font-bold text-text-primary mb-6 flex items-center">
-              <span className="text-primary mr-3">✨</span>
-              What Makes Discord Decoration Special?
-            </h2>
-            <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              <a href="/" className="text-primary hover:text-primary/80 underline">Discord Decoration</a> solves this problem by offering:
-            </p>
-
-            {/* Tutorial Image */}
-            <div className="mb-8">
-              <img
-                src="/how-to-create-free-discord-avatar-decorations.webp"
-                alt="How to Create Free Discord Avatar Decorations Tutorial"
-                className="w-full h-64 md:h-80 object-cover rounded-xl border border-border-light"
-              />
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-gradient-to-br from-primary/20 to-purple-500/20 rounded-xl p-6 border border-primary/30">
-                <h3 className="text-xl font-bold text-primary mb-3 flex items-center">
-                  <span className="mr-2">🎨</span>
-                  Massive Collection of Decorations
-                </h3>
-                <p className="text-text-secondary mb-4">
-                  The platform features an extensive library of over 4,000 avatar decorations, including:
-                </p>
-                <ul className="space-y-2 text-text-secondary">
-                  <li className="flex items-start">
-                    <span className="text-primary mr-2">•</span>
-                    <span>Official Discord decorations from past events</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="text-primary mr-2">•</span>
-                    <span>Themed collections (Gaming, Anime, Seasonal, etc.)</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="text-primary mr-2">•</span>
-                    <span>Character decorations from popular franchises</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="text-primary mr-2">•</span>
-                    <span>Unique artistic designs</span>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="bg-gradient-to-br from-success/20 to-primary/20 rounded-xl p-6 border border-success/30">
-                <h3 className="text-xl font-bold text-success mb-3 flex items-center">
-                  <span className="mr-2">💰</span>
-                  Completely Free to Use
-                </h3>
-                <p className="text-text-secondary mb-4">
-                  Unlike Discord Nitro, <a href="/" className="text-success hover:text-success/80 underline">Discord Decoration</a> doesn't charge any subscription fees. You can access all decorations and features without creating an account or providing payment information.
-                </p>
-
-                <h3 className="text-xl font-bold text-primary mb-3 flex items-center">
-                  <span className="mr-2">🚀</span>
-                  Easy-to-Use Interface
-                </h3>
-                <p className="text-text-secondary mb-4">
-                  The web application features an intuitive design that makes creating decorated avatars a breeze. Simply upload your avatar, choose a decoration, and download the result in seconds.
-                </p>
-
-                <h3 className="text-xl font-bold text-primary mb-3 flex items-center">
-                  <span className="mr-2">📱</span>
-                  Cross-Platform Compatibility
-                </h3>
-                <p className="text-text-secondary">
-                  The tool works on any device with a web browser - desktop, mobile, or tablet. No downloads or installations required.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* How to Use Section */}
-          <div className="bg-surface-higher/50 backdrop-blur-sm rounded-2xl p-8 mb-12 border border-border-light">
-            <h2 className="text-3xl font-bold text-text-primary mb-6 flex items-center">
-              <span className="text-success mr-3">📋</span>
-              How to Use Discord Decoration
-            </h2>
-            <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              Getting started with <a href="/" className="text-success hover:text-success/80 underline">Discord Decoration</a> is incredibly simple:
-            </p>
-
-            {/* Gallery Image */}
-            <div className="mb-8">
-              <img
-                src="/discord-avatar-decorations-gallery.webp"
-                alt="Discord Avatar Decorations Gallery - Preview Decorated Avatar Images"
-                className="w-full h-64 md:h-80 object-cover rounded-xl border border-border-light"
-              />
-            </div>
-
-            <div className="space-y-6">
-              {[
-                {
-                  step: 1,
-                  title: "Visit the Website",
-                  description: "Navigate to Discord Decoration in your web browser.",
-                  color: "from-primary to-purple-500"
-                },
-                {
-                  step: 2,
-                  title: "Upload Your Avatar",
-                  description: "Click on the upload area or drag and drop your current Discord avatar. The tool supports PNG, JPG, and GIF formats. Your avatar should be at least 128x128 pixels for best results.",
-                  color: "from-purple-500 to-primary"
-                },
-                {
-                  step: 3,
-                  title: "Browse Decorations",
-                  description: "Explore the extensive gallery of available decorations. Use the search function to find specific themes or styles. Preview how each decoration looks with your avatar in real-time.",
-                  color: "from-primary to-success"
-                },
-                {
-                  step: 4,
-                  title: "Customize and Download",
-                  description: "Select your preferred decoration, adjust positioning if needed, and download your decorated avatar in high quality.",
-                  color: "from-success to-warning"
-                },
-                {
-                  step: 5,
-                  title: "Update Your Discord Profile",
-                  description: "Upload the composed image through Change Avatar. Animated avatars require Nitro; use the frame extractor for a still image.",
-                  color: "from-warning to-critical"
-                }
-              ].map((item, index) => (
-                <div key={index} className="flex items-start space-x-4">
-                  <div className={`w-12 h-12 bg-gradient-to-r ${item.color} rounded-full flex items-center justify-center text-white font-bold text-xl flex-shrink-0`}>
-                    {item.step}
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-bold text-text-primary mb-2">{item.title}</h3>
-                    <p className="text-text-secondary leading-relaxed">{item.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Call to Action Section */}
-          <div className="bg-gradient-to-r from-primary/20 to-purple-500/20 rounded-2xl p-8 mb-12 border border-primary/30 text-center">
-            <h2 className="text-3xl font-bold text-text-primary mb-6">
-              🎉 Getting Started Today
-            </h2>
-            <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              Ready to transform your Discord profile? Visit <a href="/" className="text-primary hover:text-primary/80 underline font-bold">Discord Decoration</a> now and join thousands of users who have already discovered the secret to free Discord avatar decorations.
-            </p>
-            <p className="text-text-secondary text-lg leading-relaxed mb-8">
-              Whether you're a gamer looking to show off your favorite titles, an anime fan wanting to represent your favorite characters, or someone who simply wants a unique profile, <a href="/" className="text-primary hover:text-primary/80 underline font-bold">Discord Decoration</a> has the perfect decoration waiting for you.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="/discord_avatar/" className="bg-gradient-to-r from-primary to-purple-500 text-white px-8 py-3 rounded-lg font-semibold hover:from-primary/80 hover:to-purple-600 transition-all duration-200 transform hover:scale-105">
-                Browse Avatars 🎨
-              </a>
-              <a href="/discord_avatar_decoration/" className="bg-gradient-to-r from-purple-500 to-primary text-white px-8 py-3 rounded-lg font-semibold hover:from-purple-600 hover:to-primary/80 transition-all duration-200 transform hover:scale-105">
-                Explore Decorations ✨
-              </a>
-            </div>
-          </div>
-
-          {/* Conclusion Section */}
-          <div className="bg-surface-high/50 backdrop-blur-sm rounded-2xl p-8 border border-border-faint">
-            <h2 className="text-3xl font-bold text-text-primary mb-6 flex items-center">
-              <span className="text-warning mr-3">🎯</span>
-              Conclusion
-            </h2>
-            <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              To create a decorated avatar image, use <a href="/" className="text-warning hover:text-warning/80 underline font-bold">Discord Decoration</a>. You can compose and export images for free. This does not unlock native decorations, and Discord still controls which avatar formats your account can use.
-            </p>
-            <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              The platform's extensive collection, user-friendly interface, and completely free access make it the ultimate solution for Discord users who want to express their personality through their profile pictures.
-            </p>
-            <p className="text-text-secondary text-lg leading-relaxed">
-              Don't let subscription fees limit your creativity. Visit <a href="/" className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-400 font-bold">Discord Decoration</a> today and start creating amazing avatar decorations that will make your Discord profile stand out from the crowd.
-            </p>
-          </div>
-
-        </article>
-      </div>
-
-      <Footer />
-    </div>
-  );
+  return <div className="min-h-screen bg-surface-overlay">
+    <Navbar /><Breadcrumb title="How to Get Free Discord Avatar Decorations" />
+    <ArticleByline route="/blog/discord-avatar-decorations" />
+    <main className="decoration-guide"><article>
+      <h1>How to Get Free Discord Avatar Decorations</h1>
+      <p>There are two different routes: claim eligible official Discord rewards for a native decoration, or make a decorated avatar image for free with our composer. Only official rewards and purchases can add a decoration to your Discord account.</p>
+      <nav aria-label="In this guide"><a href="#official">Official free options</a><a href="#make-an-image">Make a free avatar image</a><a href="#questions">Common questions</a></nav>
+      <section id="compare"><h2>Native decoration or decorated avatar image?</h2>
+        <div className="guide-table"><table><caption>Choose the result you want before starting</caption><thead><tr><th scope="col">What changes?</th><th scope="col">Native Discord decoration</th><th scope="col">Composed avatar image</th></tr></thead><tbody>
+          <tr><th scope="row">Where you apply it</th><td>Discord’s Change Decoration menu</td><td>Discord’s Change Avatar menu</td></tr>
+          <tr><th scope="row">How you get it</th><td>Official Shop purchases or eligible rewards</td><td>Combine an avatar and a frame in this site’s free composer</td></tr>
+          <tr><th scope="row">What you receive</th><td>A decoration available to your account under its offer terms</td><td>A GIF or a still PNG with the frame included in the image</td></tr>
+          <tr><th scope="row">Animation</th><td>Managed by Discord as a separate decoration</td><td>Uploading an animated avatar requires Nitro; a PNG stays still</td></tr>
+        </tbody></table></div>
+        <p>A downloaded image does not unlock a Shop item. Our gallery is a way to browse and compose images, not a list of official items currently available for free.</p>
+      </section>
+      <section id="official"><h2>How can you get a native Discord decoration for free?</h2>
+        <h3>1. Check eligible Discord Quests</h3>
+        <p>Open Discord’s Quests area and inspect the reward before accepting a Quest. Some offers provide an avatar decoration; others award Orbs or different rewards. Complete the stated requirements and claim the reward before the deadline.</p>
+        <p>Availability, regions, supported devices and reward access periods vary. Check the offer’s own terms rather than assuming every Quest gives a permanent decoration. Discord’s <a href="https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ">Quests FAQ</a> explains eligibility and claiming.</p>
+        <h3>2. Check the Orbs Shop</h3>
+        <p>You can earn Orbs from eligible Quests and selected promotions, then redeem them for eligible items in the Orbs Shop. Look for the decoration you want and check its Orbs cost and terms. The selection may change; not every Shop item is available through Orbs.</p>
+        <p>Follow the <a href="https://support.discord.com/hc/en-us/articles/30593690165783-Discord-Orbs-FAQ">official Discord Orbs guide</a> for earning and redeeming instructions.</p>
+        <h3>3. Apply the claimed decoration</h3>
+        <p>Once a reward is available to your account, open Discord’s profile settings and use <strong>Change Decoration</strong>. See the <a href="https://support.discord.com/hc/en-us/articles/13410113109911-Avatar-Decorations-FAQ">Avatar Decorations FAQ</a> for the official application steps. This guide does not promise that a specific free promotion is active today.</p>
+      </section>
+      <section id="make-an-image"><h2>How to make a decorated avatar image for free</h2>
+        <p>If you want a downloadable profile picture, our composer combines an avatar with a decorative frame. Browse {__CATALOG_DECORATIONS__} unique decorations and {__CATALOG_AVATARS__} preset avatars, or upload your own avatar. These counts come from the site’s current selectable catalog.</p>
+        <ol><li><a href="/decorations/ideas/">Choose a curated pairing</a> and select <strong>Use this pairing</strong>, or search the <a href="/discord_avatar_decoration/">decoration gallery</a> by name or theme.</li>
+          <li>Check the combination in the composer. Replace the avatar with your own image if you prefer.</li>
+          <li>Select <strong>Save Avatar</strong>, wait for generation, then choose <strong>Save Animated GIF</strong>.</li>
+          <li>For a still PNG, select <strong>Extract still image</strong>, then <strong>Extract Frames</strong> in the extractor and click a frame to download it.</li>
+          <li>Upload the downloaded file through Discord’s <strong>Change Avatar</strong> setting and save your changes.</li></ol>
+        <p>The frame is part of the exported image and may be affected by Discord’s circular avatar crop. Animated avatar uploads require Nitro; use a PNG when you need a still avatar. Discord documents this in its <a href="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles">Custom Profiles guide</a>.</p>
+        <p>For the full button-by-button workflow and troubleshooting, follow <a href="/how-to-use/">how to make and use a decorated Discord avatar</a>.</p>
+        <a className="guide-cta" href="/?decoration=cat_ears&avatar=wumpus_1.png#profile-preview">Try a free avatar pairing</a>
+      </section>
+      <section id="questions"><h2>Common questions about free Discord decorations</h2>
+        <h3>Can I use this without Nitro?</h3><p>You can compose and download images here without Nitro. Use a still PNG for an avatar that does not need animation. Official decoration ownership and animated avatar eligibility are separate Discord account features.</p>
+        <h3>Does downloading a decoration add it to my Discord inventory?</h3><p>No. This site exports an image. It cannot grant a native decoration, claim an official reward for you or bypass Discord’s account requirements.</p>
+        <h3>Can I download a decorated avatar as a PNG?</h3><p>Yes. Generate the composition, choose Extract still image, extract its frames and click one to save a PNG. The result includes both your avatar and the frame; it is not an account-unlocking file.</p>
+        <h3>Where can I find cat ears or cute decorations?</h3><p>Start with our <a href="/decorations/cat-ears/">cat-ear pairings</a> or <a href="/decorations/cute/">cute avatar pairings</a>. Each selection can be opened in the composer, previewed and changed before export.</p>
+      </section>
+      <section><h2>Sources and review</h2><p>Reviewed on <time dateTime="2026-12-01">December 1, 2026</time> against the official Discord help pages linked above. Check Discord’s current offer details before completing a Quest or redeeming Orbs. Discord Decoration is an independent image tool and is not affiliated with Discord.</p></section>
+    </article></main><Footer />
+  </div>;
 }

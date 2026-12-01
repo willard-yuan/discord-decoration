@@ -61,7 +61,7 @@ export default function BlogList() {
     {
       id: 2,
       title: "How to Get Free Discord Avatar Decorations",
-      description: "Learn to compose decorated avatar images for free, with export instructions and an explanation of native Discord decoration and Nitro limitations.",
+      description: "Compare official Quest and Orbs rewards with free avatar image creation, then follow the GIF or PNG export guide.",
       publishDate: "2025-10-17",
       readTime: "5 min read",
       category: "Avatar Decorations",

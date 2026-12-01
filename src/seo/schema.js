@@ -1,3 +1,4 @@
+import { DECORATION_STEPS } from './decoration-guide.js';
 import { ARTICLES } from './articles.js';
 
 export const SITE_NAME = 'Discord Decoration';
@@ -120,8 +121,7 @@ export function buildSchemas(route, lang, seo, url, faqItems = [], dict = {}, co
   if (route === '/how-to-use') {
     graph.push({ '@type': 'HowTo', '@id': url + '#guide', name: seo.title,
       description: seo.description, inLanguage: lang,
-      step: ['Choose Your Avatar', 'Select Your Decoration', 'Customize Your Settings', 'Generate & Download', 'Apply to Discord']
-        .map((name, i) => ({ '@type': 'HowToStep', name, url: url + '#step' + (i + 1) })) });
+      step: DECORATION_STEPS.map((step, i) => ({ '@type': 'HowToStep', ...step, url: url + '#step' + (i + 1) })) });
     page.mainEntity = { '@id': url + '#guide' };
   }
   if (['/', '/discord_front', '/gif-extractor', '/discord-colored-text'].includes(route)) {

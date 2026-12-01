@@ -341,7 +341,7 @@ const DiscordAvatarDecoration = () => {
     // Filter by search query
     if (searchQuery.trim()) {
       const filtered = {};
-      const query = searchQuery.toLowerCase();
+      const query = searchQuery.trim().toLowerCase();
       
       Object.entries(allCategories).forEach(([categoryName, decorations]) => {
         const filteredDecorations = decorations.filter(decoration => 
@@ -417,6 +417,9 @@ const DiscordAvatarDecoration = () => {
             <p className="text-lg md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed font-medium animate-slide-in-up delay-100">
               {t('deco.subtitle')}
             </p>
+            {lang === 'en' && <p className="text-sm text-text-secondary max-w-3xl mx-auto mt-4">
+              Free image composition does not unlock native Discord decorations. <a href="/blog/discord-avatar-decorations/" className="underline">Compare official free rewards and avatar images</a>, or <a href="/how-to-use/" className="underline">follow the GIF / PNG export guide</a>.
+            </p>}
             
             {/* Search Bar */}
             <div className="max-w-2xl mx-auto mb-12 animate-slide-in-up delay-200 mt-12">
@@ -540,6 +543,9 @@ const DiscordAvatarDecoration = () => {
             <p className="text-text-secondary">
               {t('deco.noResultsDesc')}
             </p>
+            {lang === 'en' && <p className="mt-4 text-text-secondary">
+              Need a starting point? Explore <a className="underline" href="/decorations/cat-ears/">cat ears</a>, <a className="underline" href="/decorations/cute/">cute frames</a> or <a className="underline" href="/decorations/ideas/">curated pairings</a>.
+            </p>}
           </div>
         )}
 
@@ -554,6 +560,7 @@ const DiscordAvatarDecoration = () => {
           >
             {t('deco.ctaBtn')}
           </a>
+          {lang === 'en' && <p className="mt-4 text-text-secondary"><a href="/how-to-use/" className="underline">How to preview, download and apply your avatar</a></p>}
         </div>
       </div>
       <Footer />
