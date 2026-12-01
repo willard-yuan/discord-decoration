@@ -11,7 +11,7 @@ try {
     await ctx.route('**/*', r => { const u = new URL(r.request().url()); return u.origin !== origin && /^https?:/.test(u.protocol) ? r.abort() : r.continue(); });
     const page = await ctx.newPage(); page.on('pageerror', e => errors.push(e.message));
     await page.goto(origin + '/discord_avatar_decoration/'); await page.locator('#search-bar').waitFor(); await page.waitForTimeout(800);
-    const cards = () => page.locator('button[aria-label^="Select "][aria-label$=" decoration"]');
+    const cards = () => page.locator('button[aria-label^="Select "][aria-label$=" decoration"]:visible');
     const names = () => cards().evaluateAll(els => els.map(e => e.getAttribute('aria-label')));
     const result = { all: await names() };
     await page.locator('#search-bar').fill('cat'); await page.waitForTimeout(150); result.search = await names(); assert.ok(result.search.length);

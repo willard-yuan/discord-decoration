@@ -1,0 +1,20 @@
+/* Keep the first two possible desktop rows fully rendered.
+   Later cards are below the initial fold. Unsupported browsers retain the
+   ordinary grid, including all search, focus and preview behavior. */
+@supports (content-visibility: auto) and (container-type: inline-size) and (height: 1cqi) {
+  .decoration-gallery-grid {
+    container-type: inline-size;
+    --gallery-columns: 1;
+  }
+  .decoration-gallery-deferred {
+    content-visibility: auto;
+    /* Square image + padding, title, collection label and two description lines.
+       `auto` remembers the actual height after the card has been rendered. */
+    contain-intrinsic-block-size: auto calc((100cqi - (var(--gallery-columns) - 1) * 1.5rem) / var(--gallery-columns) + 5.5rem);
+    overflow-clip-margin: 6px;
+  }
+  @media (min-width: 640px) { .decoration-gallery-grid { --gallery-columns: 2; } }
+  @media (min-width: 768px) { .decoration-gallery-grid { --gallery-columns: 3; } }
+  @media (min-width: 1024px) { .decoration-gallery-grid { --gallery-columns: 4; } }
+  @media (min-width: 1280px) { .decoration-gallery-grid { --gallery-columns: 5; } }
+}

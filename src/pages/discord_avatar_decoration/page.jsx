@@ -1,4 +1,5 @@
-import React, { useState, useMemo, useEffect, useRef } from 'react';
+import React, { useState, useMemo, useEffect, useRef, useCallback, memo } from 'react';
+import './gallery.css';
 import { useI18n } from '@/i18n/index.jsx';
 import { decorationsData } from '../../data/decorations';
 import Navbar from '@/components/Navbar.jsx';
@@ -33,6 +34,50 @@ const CATEGORY_KEYS = {
   'Shop Collections': 'cat.shop',
   'Other': 'cat.other',
 };
+
+// Keep the expensive image/text subtree mounted while filtering. Only the
+// lightweight wrapper visibility changes; previews still use the same asset.
+const DecorationCard = memo(function DecorationCard({ decoration, t, onSelect }) {
+  return (
+    <button
+      className="w-full bg-surface-secondary rounded-lg p-4 hover:bg-surface-tertiary transition-colors duration-200 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-accent-primary focus:ring-offset-2 focus:ring-offset-surface-primary"
+      onClick={() => onSelect(decoration.f, decoration.n)}
+      aria-label={`Select ${decoration.n} decoration`}
+    >
+      <div className="aspect-square bg-surface-tertiary rounded-lg mb-3 flex items-center justify-center overflow-hidden relative">
+        <img
+          src={`/decorations/${decoration.f}.png`}
+          alt={decoration.n}
+          className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-200"
+          loading="lazy"
+          decoding="async"
+        />
+        <div className="absolute inset-0 rounded-lg opacity-0 group-hover:opacity-100 transition-all duration-300 bg-gradient-to-br from-black/40 via-primary/20 to-pink-600/20 backdrop-blur-[2px] flex items-center justify-center pointer-events-none">
+          <div className="shiny-button relative inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-white text-sm font-medium shadow-md ring-0 group-hover:ring-1 group-hover:ring-primary/30 group-hover:scale-105 transition-transform duration-300">
+            <span className="place-items-center w-4 h-4 text-white/90">
+              <Icons.search size="16px" />
+            </span>
+            <span className="ginto hidden sm:inline">{t('deco.clickPreview')}</span>
+            <span className="ginto inline sm:hidden">{t('deco.tapPreview')}</span>
+          </div>
+        </div>
+      </div>
+      <div className="text-center">
+        <h3 className="text-sm font-semibold text-text-primary mb-1 truncate" title={decoration.n}>
+          {decoration.n}
+        </h3>
+        <p className="text-xs text-text-tertiary mb-1 truncate" title={decoration.subcategory}>
+          {decoration.subcategory}
+        </p>
+        {decoration.d && decoration.d !== "Give your avatar a new look." && (
+          <p className="text-xs text-text-secondary line-clamp-2" title={decoration.d}>
+            {decoration.d}
+          </p>
+        )}
+      </div>
+    </button>
+  );
+});
 
 const DiscordAvatarDecoration = () => {
   const { t, lang } = useI18n();
@@ -94,11 +139,11 @@ const DiscordAvatarDecoration = () => {
   }, []);
 
   // Handle decoration click to open profile preview modal
-  const handleDecorationClick = (decorationFile, decorationName) => {
+  const handleDecorationClick = useCallback((decorationFile, decorationName) => {
     setPreviewDecorationUrl(`/decorations/${decorationFile}.png`);
     setPreviewDecorationName(decorationName || '');
     setIsPreviewOpen(true);
-  };
+  }, []);
 
   const copyDecorationName = async () => {
     try {
@@ -336,49 +381,30 @@ const DiscordAvatarDecoration = () => {
     return categories;
   }, []);
 
-  // Filter decorations based on search query and selected category
+  // The first two possible desktop rows are always fully rendered. All other
+  // cards start below the initial fold and may use browser rendering containment.
+  const eagerDecorations = useMemo(() => new Set(Object.values(allCategories).flat().slice(0, 10)), [allCategories]);
+
+  // Normalize once, preserving the existing per-field substring semantics.
+  const searchFields = useMemo(() => new Map(
+    Object.values(allCategories).flat().map(decoration => [decoration,
+      [decoration.n, decoration.subcategory, decoration.d, decoration.parentDecoration]
+        .filter(Boolean).map(value => value.toLowerCase())])
+  ), [allCategories]);
+
   const filteredCategories = useMemo(() => {
-    // Filter by search query
-    if (searchQuery.trim()) {
-      const filtered = {};
-      const query = searchQuery.trim().toLowerCase();
-      
-      Object.entries(allCategories).forEach(([categoryName, decorations]) => {
-        const filteredDecorations = decorations.filter(decoration => 
-          decoration.n.toLowerCase().includes(query) ||
-          decoration.subcategory.toLowerCase().includes(query) ||
-          (decoration.d && decoration.d.toLowerCase().includes(query)) ||
-          (decoration.parentDecoration && decoration.parentDecoration.toLowerCase().includes(query))
-        );
-        
-        if (filteredDecorations.length > 0) {
-          filtered[categoryName] = filteredDecorations;
-        }
-      });
-
-      // If category is selected, filter the search results
-      if (selectedCategory !== 'All') {
-        const categoryFiltered = {};
-        if (filtered[selectedCategory]) {
-          categoryFiltered[selectedCategory] = filtered[selectedCategory];
-        }
-        return categoryFiltered;
-      }
-      
-      return filtered;
+    const query = searchQuery.trim().toLowerCase();
+    const filtered = {};
+    for (const [name, decorations] of Object.entries(allCategories)) {
+      if (selectedCategory !== 'All' && selectedCategory !== name) continue;
+      const matches = query
+        ? decorations.filter(decoration => searchFields.get(decoration).some(field => field.includes(query)))
+        : decorations;
+      if (matches.length) filtered[name] = matches;
     }
-
-    // Filter by selected category (no search)
-    if (selectedCategory !== 'All') {
-      const filtered = {};
-      if (allCategories[selectedCategory]) {
-        filtered[selectedCategory] = allCategories[selectedCategory];
-      }
-      return filtered;
-    }
-    
-    return allCategories;
-  }, [searchQuery, selectedCategory, allCategories]);
+    return filtered;
+  }, [searchQuery, selectedCategory, allCategories, searchFields]);
+  const visibleDecorations = useMemo(() => new Set(Object.values(filteredCategories).flat()), [filteredCategories]);
 
   const categoryColors = {
     'All': 'from-slate-500 to-slate-700',
@@ -474,58 +500,20 @@ const DiscordAvatarDecoration = () => {
           </div>
         </div>
 
-        {Object.entries(filteredCategories).map(([categoryName, decorations]) => {
-          if (decorations.length === 0) return null;
+        {Object.entries(allCategories).map(([categoryName, decorations]) => {
+          const count = filteredCategories[categoryName]?.length || 0;
           
           return (
-            <div key={categoryName} className="mb-12">
+            <div key={categoryName} className="mb-12" hidden={count === 0}>
               <h2 className="text-2xl md:text-3xl font-bold text-text-primary mb-6 border-b border-border-primary pb-2">
                 {t(CATEGORY_KEYS[categoryName] || categoryName)}
-                <span className="text-sm font-normal text-text-secondary ml-2">{t('deco.countLabel', { count: decorations.length })}</span>
+                <span className="text-sm font-normal text-text-secondary ml-2">{t('deco.countLabel', { count })}</span>
               </h2>
               
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+              <div className="decoration-gallery-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
                 {decorations.map((decoration, index) => (
-                  <div key={index} className="relative">
-                    <button 
-                      className="w-full bg-surface-secondary rounded-lg p-4 hover:bg-surface-tertiary transition-colors duration-200 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-accent-primary focus:ring-offset-2 focus:ring-offset-surface-primary"
-                      onClick={() => handleDecorationClick(decoration.f, decoration.n)}
-                      aria-label={`Select ${decoration.n} decoration`}
-                    >
-                      <div className="aspect-square bg-surface-tertiary rounded-lg mb-3 flex items-center justify-center overflow-hidden relative">
-                        <img 
-                          src={`/decorations/${decoration.f}.png`}
-                          alt={decoration.n}
-                          className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-200"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <div className="absolute inset-0 rounded-lg opacity-0 group-hover:opacity-100 transition-all duration-300 bg-gradient-to-br from-black/40 via-primary/20 to-pink-600/20 backdrop-blur-[2px] flex items-center justify-center pointer-events-none">
-                          <div className="shiny-button relative inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-white text-sm font-medium shadow-md ring-0 group-hover:ring-1 group-hover:ring-primary/30 group-hover:scale-105 transition-transform duration-300">
-                            <span className="place-items-center w-4 h-4 text-white/90">
-                              <Icons.search size="16px" />
-                            </span>
-                            <span className="ginto hidden sm:inline">{t('deco.clickPreview')}</span>
-                            <span className="ginto inline sm:hidden">{t('deco.tapPreview')}</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="text-center">
-                        <h3 className="text-sm font-semibold text-text-primary mb-1 truncate" title={decoration.n}>
-                          {decoration.n}
-                        </h3>
-                        <p className="text-xs text-text-tertiary mb-1 truncate" title={decoration.subcategory}>
-                          {decoration.subcategory}
-                        </p>
-                        {decoration.d && decoration.d !== "Give your avatar a new look." && (
-                          <p className="text-xs text-text-secondary line-clamp-2" title={decoration.d}>
-                            {decoration.d}
-                          </p>
-                        )}
-                      </div>
-                    </button>
-                    
-                    
+                  <div key={`${decoration.f}:${index}`} className={`decoration-gallery-card relative${eagerDecorations.has(decoration) ? '' : ' decoration-gallery-deferred'}`} hidden={!visibleDecorations.has(decoration)}>
+                    <DecorationCard decoration={decoration} t={t} onSelect={handleDecorationClick} />
                   </div>
                 ))}
               </div>
