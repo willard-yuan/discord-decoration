@@ -56,7 +56,15 @@ export default function RouteMetadata() {
     }
     let script = document.head.querySelector('script[data-site-schema]');
     if (!script) { script = document.createElement('script'); script.type = 'application/ld+json'; script.dataset.siteSchema = ''; document.head.append(script); }
-    script.textContent = JSON.stringify(buildSchemas(route, pageLang, seo, url, dict[route === '/discord-colored-text' ? 'coloredText.faq.items' : 'faq.items'] || [], dict));
+    let cancelled = false;
+    if (route.startsWith('/decorations/')) {
+      import('@/pages/decorations/collections.js').then(({ collectionForRoute }) => {
+        if (!cancelled) script.textContent = JSON.stringify(buildSchemas(route, pageLang, seo, url, [], dict, collectionForRoute(route)));
+      });
+    } else {
+      script.textContent = JSON.stringify(buildSchemas(route, pageLang, seo, url, dict[route === '/discord-colored-text' ? 'coloredText.faq.items' : 'faq.items'] || [], dict));
+    }
+    return () => { cancelled = true; };
   }, [path, lang, dict]);
   return null;
 }

@@ -30,6 +30,9 @@ export const HOME_DESCRIPTIONS = {
 };
 
 export const EN_ONLY_SEO = {
+  "/decorations/ideas": { title: "Discord Avatar Decoration Ideas - Discord Decoration", desc: "Explore 12 curated avatar and frame pairings. Preview each decoration, choose a combination, and customize your avatar image with our free online composer." },
+  "/decorations/cat-ears": { title: "Cat Ear Discord Avatar Decorations - Discord Decoration", desc: "Preview Cat Ears, Neon Cat Hoodie, Cat Onesie and seasonal cat frames. Pick a pairing, then customize and export your avatar image in the free composer." },
+  "/decorations/cute": { title: "Cute Discord Avatar Decorations - Discord Decoration", desc: "Try Berry Bunny, Mochi Bunny, Heartbloom and other cute avatar frames. Preview a pairing, choose your own picture and create a decorated avatar image for free." },
   "/how-to-use": { title: "How to Use - Discord Avatar Decorations Guide", desc: "Complete step-by-step guide on how to create and apply fake Discord avatar decorations. Learn to customize your Discord profile for free." },
   "/privacy-policy": { title: "Privacy Policy - Discord Avatar Decoration Generator", desc: "Privacy Policy for Discord Avatar Decoration Generator. Learn how we protect your privacy and handle your data when using our free Discord tools." },
   "/404": { title: "Page Not Found - Discord Decoration", desc: "The page you are looking for does not exist. Try our free Discord avatar decoration tools instead." },

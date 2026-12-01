@@ -158,7 +158,7 @@ const AvatarData = createContext(null);
 const DecorationData = createContext(null);
 
 const ExtraLinks = () => {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   return (
   <>
     {/* share with friends */}
@@ -235,6 +235,7 @@ const ExtraLinks = () => {
     {/* Links */}
     <div className="flex flex-col justify-start items-stretch rounded-lg w-full font-medium select-none">
       <p className="font-bold">{t("links.title")}</p>
+      {lang === "en" && <a className="mt-3 p-2 button-outline" href="/decorations/ideas/">Explore decoration pairings →</a>}
       <a
         className="flex justify-start items-center gap-2 mt-3 p-2 button-outline"
         href="/other-tools/"
@@ -364,6 +365,21 @@ const App = ({ ensureLoaded }) => {
   const [decoSearch, setDecoSearch] = useState("");
 
   const router = useLocation();
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const decorationId = params.get('decoration');
+    const avatarId = params.get('avatar');
+    if (!decorationId && !avatarId) return;
+    const decoration = decorationId && decorationsData.flatMap(group => group.data.flatMap(category => category.i)).find(item => item.f === decorationId);
+    const avatar = avatarId && avatarsData.find(item => item.f === avatarId);
+    if (decoration) { setDecoUrl('/decorations/' + decoration.f + '.png'); setName(decoration.n); setDescription(decoration.d || ''); }
+    if (avatar) { setAvUrl('/avatars/' + avatar.f); setAvatarName(avatar.n); }
+    if (decoration || avatar) {
+      const frame = requestAnimationFrame(() => document.getElementById('profile-preview')?.scrollIntoView({ block: 'start' }));
+      return () => cancelAnimationFrame(frame);
+    }
+  }, [router.url]);
 
   // @ts-ignore
   const getBannerImage = useCallback(() => {

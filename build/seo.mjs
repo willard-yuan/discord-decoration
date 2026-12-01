@@ -1,3 +1,4 @@
+import { collectionForRoute } from '../src/pages/decorations/collections.js';
 /**
  * Post-build SEO + multilingual prerender step.
  *
@@ -74,6 +75,7 @@ const TRANSLATED_ROUTES = [
 
 // All routes for the sitemap (mirrors the existing sitemap.xml).
 const ALL_ROUTES = [
+  "/decorations/ideas", "/decorations/cat-ears", "/decorations/cute",
   "/", "/discord_avatar", "/discord_avatar_decoration", "/discord_front",
   "/gif-extractor", "/discord-colored-text", "/discord-ansi-color-codes", "/other-tools", "/how-to-use", "/blog",
   "/blog/discord-avatar-decorations", "/blog/discord-font",
@@ -85,6 +87,9 @@ const ALL_ROUTES = [
 ];
 
 const SITEMAP_META = {
+  "/decorations/ideas": { changefreq: "monthly", priority: "0.8" },
+  "/decorations/cat-ears": { changefreq: "monthly", priority: "0.8" },
+  "/decorations/cute": { changefreq: "monthly", priority: "0.8" },
   "/": { changefreq: "weekly", priority: "1.0" },
   "/discord_avatar": { changefreq: "monthly", priority: "0.9" },
   "/discord_avatar_decoration": { changefreq: "monthly", priority: "0.9" },
@@ -152,7 +157,7 @@ function buildHreflang(route) {
 
 function buildJsonLd(route, lang, seo, canonicalUrl) {
   const dict = DICTS[lang] || DICTS[DEFAULT_LANG];
-  return [buildSchemas(route, lang, seo, canonicalUrl, dict[route === "/discord-colored-text" ? "coloredText.faq.items" : "faq.items"] || [], dict)];
+  return [buildSchemas(route, lang, seo, canonicalUrl, dict[route === "/discord-colored-text" ? "coloredText.faq.items" : "faq.items"] || [], dict, collectionForRoute(route))];
 }
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

@@ -8,6 +8,7 @@ import {
 } from "preact-iso";
 import { useEffect, useLayoutEffect } from "preact/hooks";
 
+const DecorationCollection = lazy(() => import("@/pages/decorations/page.jsx"));
 const Home = lazy(() => import("@/pages/page.jsx"));
 const Discussion = lazy(() => import("@/pages/discuss/page.jsx"));
 const GifExtractor = lazy(() => import("@/pages/gif-extractor/page.jsx"));
@@ -87,6 +88,7 @@ for (const l of LANGUAGES) {
 }
 // English-only routes (no translations published).
 allRoutes.push(
+  ...["ideas", "cat-ears", "cute"].map(slug => <Route path={`/decorations/${slug}`} component={withLang("en", DecorationCollection)} />),
   <Route path="/discuss" component={Discussion} />,
   <Route path="/gif-extractor" component={GifExtractor} />,
   <Route path="/discord-colored-text" component={DiscordColoredText} />,

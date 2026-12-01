@@ -402,6 +402,11 @@ const DiscordAvatarDecoration = () => {
       <Breadcrumb />
       <AdBanner slot="8693653904" />
       <div className="max-w-7xl mx-auto px-4 py-8">
+        {lang === 'en' && <nav aria-label="Decoration collections" className="flex flex-wrap justify-center gap-4 mb-6">
+          <a href="/decorations/ideas/" className="underline">Decoration ideas</a>
+          <a href="/decorations/cat-ears/" className="underline">Cat ears</a>
+          <a href="/decorations/cute/" className="underline">Cute decorations</a>
+        </nav>}
         <div className="text-center mb-10 relative z-10">
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-purple-500/10 rounded-full blur-[120px] -z-10" />
             <h1 className="text-5xl md:text-7xl font-black ginto tracking-tight mb-6 animate-slide-in-up">

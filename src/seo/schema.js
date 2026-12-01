@@ -60,7 +60,7 @@ function breadcrumbTrail(route, lang, seo, url, dict = {}) {
 
 // Use the published editorial organization. No individual authorship is inferred
 // from a GitHub account or invented to satisfy an audit's Person recommendation.
-export function buildSchemas(route, lang, seo, url, faqItems = [], dict = {}) {
+export function buildSchemas(route, lang, seo, url, faqItems = [], dict = {}, collection) {
   const origin = new URL(url).origin;
   const organization = {
     '@type': 'Organization', '@id': origin + '/#organization',
@@ -84,6 +84,20 @@ export function buildSchemas(route, lang, seo, url, faqItems = [], dict = {}) {
     page.breadcrumb = { '@id': breadcrumb['@id'] };
   }
   if (['/blog', '/other-tools', '/discord_avatar', '/discord_avatar_decoration', '/changelog'].includes(route)) page['@type'] = 'CollectionPage';
+  if (collection) {
+    page['@type'] = 'CollectionPage';
+    const list = { '@type': 'ItemList', '@id': url + '#items', numberOfItems: collection.items.length,
+      itemListElement: collection.items.map((item, i) => ({ '@type': 'ListItem', position: i + 1,
+        name: item.name, url: url + '#' + item.id, image: origin + '/mdecorations/' + item.id + '.webp' })) };
+    const trail = { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: origin + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Avatar decorations', item: origin + '/discord_avatar_decoration/' },
+      { '@type': 'ListItem', position: 3, name: collection.label, item: url },
+    ] };
+    graph.push(list, trail);
+    page.mainEntity = { '@id': list['@id'] };
+    page.breadcrumb = { '@id': trail['@id'] };
+  }
   if (route === '/about-us') page.mainEntity = { '@id': organization['@id'] };
   if (ARTICLES[route]) {
     const article = {
