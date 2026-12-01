@@ -61,7 +61,7 @@ export default function BlogList() {
     {
       id: 2,
       title: "How to Get Free Discord Avatar Decorations",
-      description: "Transform your Discord profile with stunning avatar decorations without spending a dime on Nitro. Learn how to get free Discord decorations with Discord Decoration.",
+      description: "Learn to compose decorated avatar images for free, with export instructions and an explanation of native Discord decoration and Nitro limitations.",
       publishDate: "2025-10-17",
       readTime: "5 min read",
       category: "Avatar Decorations",

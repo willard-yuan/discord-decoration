@@ -182,11 +182,11 @@ const Hero = () => {
           {/* Stats or features */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
             <div className="text-center">
-              <div className="text-3xl sm:text-4xl font-bold text-primary ginto mb-2">300+</div>
+              <div className="text-3xl sm:text-4xl font-bold text-primary ginto mb-2">{__CATALOG_AVATARS__}</div>
               <h3 className="text-text-muted">{t("hero.avatarPresets")}</h3>
             </div>
             <div className="text-center">
-              <div className="text-3xl sm:text-4xl font-bold text-purple-400 ginto mb-2">600+</div>
+              <div className="text-3xl sm:text-4xl font-bold text-purple-400 ginto mb-2">{__CATALOG_DECORATIONS__}</div>
               <h3 className="text-text-muted">{t("hero.decorations")}</h3>
             </div>
             <div className="text-center">

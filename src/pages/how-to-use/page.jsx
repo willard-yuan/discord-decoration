@@ -67,7 +67,7 @@ export default function HowToUse() {
             </div>
             <div>
               <h3 className="text-lg font-semibold text-blue-300 mb-2">💰 Completely Free</h3>
-              <p className="text-gray-300">No Discord Nitro required - works with any account</p>
+              <p className="text-gray-300">Free image composition; Discord account features have separate requirements</p>
             </div>
             <div>
               <h3 className="text-lg font-semibold text-green-300 mb-2">📱 Universal Compatibility</h3>
@@ -312,7 +312,7 @@ export default function HowToUse() {
                 </ul>
                 <div className="mt-6 p-4 bg-cyan-500/20 rounded-lg border border-cyan-400/30">
                   <p className="text-cyan-200 text-sm">
-                    <strong>💡 Pro Tip:</strong> Your decoration will be visible to everyone in servers and DMs, no Discord Nitro required!
+                    <strong>💡 Pro Tip:</strong> Upload the result as your avatar image, not through Change Decoration. Animated avatars require Nitro; use a still frame when needed.
                   </p>
                 </div>
               </div>

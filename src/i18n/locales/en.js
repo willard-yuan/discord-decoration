@@ -20,7 +20,7 @@ export default {
   "hero.titleFree": "Free Avatar Decorations for Discord",
   "hero.subtitle1":
     "Create stunning profile pictures with custom Discord avatar decorations.",
-  "hero.subtitle2": "Use Discord decorations for free without spending money.",
+  "hero.subtitle2": "Create avatar images for free; native Discord decorations and Nitro features are not unlocked.",
   "hero.getStarted": "Get Started",
   "hero.learnMore": "Learn More →",
   "hero.avatarPresets": "Avatar Presets",
@@ -216,7 +216,7 @@ export default {
   "avatar.h1": "Discord Avatar Gallery",
   "avatar.subtitle": "Explore our collection of Discord avatars organized by categories. Find the perfect avatar to express your personality on Discord.",
   "avatar.searchTitle": "Find Your Perfect Avatar",
-  "avatar.searchCount": "Search through {count}+ unique Discord avatars",
+  "avatar.searchCount": "Search through {count} unique Discord avatars",
   "avatar.searchPlaceholder": "Search avatars...",
   "avatar.countLabel": "({count} avatars)",
   "avatar.clickPreview": "Click to preview",
@@ -245,7 +245,7 @@ export default {
   "deco.h1": "Discord Avatar Decorations Gallery",
   "deco.subtitle": "Discover our extensive collection of Discord avatar decorations organized by themes. Add some flair to your Discord profile with these amazing decorations.",
   "deco.searchTitle": "Find Your Perfect Decoration",
-  "deco.searchCount": "Search through {count}+ unique Discord decorations",
+  "deco.searchCount": "Search through {count} unique Discord decorations",
   "deco.searchPlaceholder": "Search decorations...",
   "deco.countLabel": "({count} decorations)",
   "deco.clickPreview": "Click to preview",
@@ -309,13 +309,13 @@ export default {
     { "q": "What are Discord avatar decorations?", "a": "Discord avatar decorations are visual enhancements that appear around your profile picture. They add frames, effects, or animated elements to make your avatar stand out in servers and direct messages." },
     { "q": "Are these decorations really free?", "a": "Yes! Our Discord decoration generator is completely free to use. You don't need Discord Nitro or any paid subscription to create and download custom decorations for your profile." },
     { "q": "How do I apply decorations to my Discord avatar?", "a": "After creating your decoration, download the generated image and set it as your Discord profile picture. The decoration will be embedded directly into your avatar image." },
-    { "q": "Do I need Discord Nitro to use these decorations?", "a": "No, you don't need Discord Nitro! Our tool creates decorations that are embedded directly into your avatar image, so they work with any Discord account type." },
+    { "q": "Do I need Discord Nitro to use these decorations?", "a": "Creating an avatar image is free. This does not unlock native Discord decorations. Animated avatars require Nitro; use a still frame if your account cannot display GIF avatars." },
     { "q": "Can I customize the decoration colors and styles?", "a": "Absolutely! Our decoration generator offers various customization options including different frames, colors, effects, and animation styles to match your personal preference." },
     { "q": "Will the decorations work on mobile Discord?", "a": "Yes, since the decorations are embedded into your avatar image, they will display correctly on all Discord platforms including mobile apps, desktop, and web versions." },
     { "q": "How many decorations can I create?", "a": "There's no limit! You can create as many different decorations as you want. Feel free to experiment with different styles and change your decorated avatar whenever you like." },
-    { "q": "Are the decorations animated?", "a": "We offer both static and animated decoration options. Animated decorations will loop continuously and add dynamic visual effects to your Discord profile." },
-    { "q": "Can I use my own images for decorations?", "a": "Currently, our tool provides a curated selection of high-quality decoration templates. We're working on adding custom image upload functionality in future updates." },
-    { "q": "Is there a size limit for avatar images?", "a": "Discord requires profile pictures to be under 8MB and at least 128x128 pixels. Our tool automatically optimizes your decorated avatar to meet Discord's requirements while maintaining quality." }
+    { "q": "Are the decorations animated?", "a": "Creating an avatar image is free. This does not unlock native Discord decorations. Animated avatars require Nitro; use a still frame if your account cannot display GIF avatars." },
+    { "q": "Can I use my own images for decorations?", "a": "You can upload an avatar image and choose a frame from the catalog. The output is a composed image, not a native Discord decoration." },
+    { "q": "Is there a size limit for avatar images?", "a": "Check Discord’s current upload requirements before applying your image. This tool does not guarantee that every export meets Discord’s file-size limits." }
   ],
 
   // ---- Changelog (changelog) ----

@@ -1,3 +1,4 @@
+import { catalogStats } from './catalog.mjs';
 import { LANGUAGES, DEFAULT_LANG } from '../src/i18n/languages.js';
 
 // Runs in <head>, before the first paint. The banner is already in SSR HTML;
@@ -27,6 +28,7 @@ export async function performancePlugin() {
   const moduleId = 'virtual:banner-messages';
   return {
     name: 'performance-bootstrap',
+    config() { return { define: { __CATALOG_AVATARS__: JSON.stringify(catalogStats.avatars), __CATALOG_DECORATIONS__: JSON.stringify(catalogStats.decorations) } }; },
     resolveId(id) { if (id === moduleId) return '\0' + moduleId; },
     load(id) { if (id === '\0' + moduleId) return `export default ${JSON.stringify(messages)}`; },
     transformIndexHtml: {

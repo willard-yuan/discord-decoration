@@ -10,7 +10,7 @@ export const ARTICLES = {
   },
   "/blog/discord-avatar-decorations": {
     "datePublished": "2024-01-15",
-    "dateModified": "2024-01-15"
+    "dateModified": "2026-12-01"
   },
   "/blog/discord-font": {
     "datePublished": "2024-01-15",
@@ -18,6 +18,6 @@ export const ARTICLES = {
   },
   "/blog/new-free-discord-avatar-decorations": {
     "datePublished": "2025-11-02",
-    "dateModified": "2025-11-02"
+    "dateModified": "2026-12-01"
   }
 };

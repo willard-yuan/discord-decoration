@@ -64,8 +64,8 @@ export default function AboutUs() {
             <div className="space-y-6 text-text-secondary text-lg leading-relaxed">
               <p>
                 It all started in early 2023 when our founder, a passionate Discord user and developer, noticed something frustrating: 
-                the beautiful avatar decorations that made profiles stand out were locked behind Discord Nitro's paywall. 
-                While Discord Nitro offers great value, not everyone could afford the subscription just for cosmetic features.
+                people wanted a simple way to compose avatar images with decorative frames.
+                Our image tools complement Discord; they do not unlock its native decorations or subscription features.
               </p>
               
               <p>

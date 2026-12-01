@@ -366,7 +366,7 @@ const DiscordAvatar = () => {
                     <h2 className="text-2xl font-bold text-white">{t('avatar.searchTitle')}</h2>
                   </div>
                   <p className="text-gray-400 text-sm font-medium">
-                    {t('avatar.searchCount', { count: Object.values(allCategories).flat().length })}
+                    {t('avatar.searchCount', { count: __CATALOG_AVATARS__ })}
                   </p>
                 </div>
                 <SearchBar 

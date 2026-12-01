@@ -20,7 +20,7 @@ export default {
   "hero.subtitle1":
     "Crea fantastiche foto del profilo con decorazioni per avatar personalizzate di Discord.",
   "hero.subtitle2":
-    "Usa le decorazioni di Discord gratis, senza spendere denaro.",
+    "Crea immagini avatar gratis. Non vengono sbloccate decorazioni native di Discord o funzioni Nitro.",
   "hero.getStarted": "Inizia",
   "hero.learnMore": "Scopri di più →",
   "hero.avatarPresets": "Avatar predefiniti",
@@ -305,11 +305,11 @@ export default {
     { "q": "Cosa sono le decorazioni per avatar Discord?", "a": "Le decorazioni per avatar Discord sono miglioramenti visivi che appaiono attorno alla tua foto del profilo. Aggiungono cornici, effetti o elementi animati per far risaltare il tuo avatar nei server e nei messaggi diretti." },
     { "q": "Queste decorazioni sono davvero gratis?", "a": "Sì! Il nostro generatore di decorazioni Discord è completamente gratuito. Non ti serve Discord Nitro né alcun abbonamento a pagamento per creare e scaricare decorazioni personalizzate per il tuo profilo." },
     { "q": "Come applico le decorazioni al mio avatar Discord?", "a": "Dopo aver creato la decorazione, scarica l'immagine generata e impostala come foto del profilo Discord. La decorazione verrà incorporata direttamente nell'immagine del tuo avatar." },
-    { "q": "Ho bisogno di Discord Nitro per usare queste decorazioni?", "a": "No, non ti serve Discord Nitro! Il nostro strumento crea decorazioni incorporate direttamente nell'immagine del tuo avatar, quindi funzionano con qualsiasi tipo di account Discord." },
+    { "q": "Ho bisogno di Discord Nitro per usare queste decorazioni?", "a": "Creare l’immagine è gratis e non sblocca decorazioni native. Gli avatar animati richiedono Nitro; usa un fotogramma statico se il tuo account non li supporta." },
     { "q": "Posso personalizzare colori e stili delle decorazioni?", "a": "Certamente! Il nostro generatore di decorazioni offre diverse opzioni di personalizzazione, tra cui cornici, colori, effetti e stili di animazione diversi in base ai tuoi gusti." },
     { "q": "Le decorazioni funzionano su Discord mobile?", "a": "Sì, poiché le decorazioni sono incorporate nell'immagine del tuo avatar, vengono visualizzate correttamente su tutte le piattaforme Discord, incluse app mobile, desktop e web." },
     { "q": "Quante decorazioni posso creare?", "a": "Non c'è limite! Puoi creare quante decorazioni diverse desideri. Sperimenta con stili diversi e cambia il tuo avatar decorato quando vuoi." },
-    { "q": "Le decorazioni sono animate?", "a": "Offriamo opzioni di decorazioni statiche e animate. Le decorazioni animate scorrono in loop continuo e aggiungono effetti visivi dinamici al tuo profilo Discord." },
+    { "q": "Le decorazioni sono animate?", "a": "Creare l’immagine è gratis e non sblocca decorazioni native. Gli avatar animati richiedono Nitro; usa un fotogramma statico se il tuo account non li supporta." },
     { "q": "Posso usare le mie immagini per le decorazioni?", "a": "Al momento il nostro strumento offre una selezione curata di modelli di decorazioni di alta qualità. Stiamo lavorando per aggiungere la funzione di caricamento di immagini personalizzate nei prossimi aggiornamenti." },
     { "q": "C'è un limite di dimensioni per le immagini degli avatar?", "a": "Discord richiede che le foto del profilo siano inferiori a 8 MB e di almeno 128x128 pixel. Il nostro strumento ottimizza automaticamente il tuo avatar decorato per rispettare i requisiti di Discord mantenendo la qualità." }
   ],

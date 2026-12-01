@@ -18,7 +18,7 @@ export default {
   "hero.titleFree": "Darmowe ozdoby awatara dla Discord",
   "hero.subtitle1":
     "Twórz oszałamiające zdjęcia profilowe dzięki niestandardowym ozdobom awatara Discord.",
-  "hero.subtitle2": "Używaj ozdób Discord za darmo bez wydawania pieniędzy.",
+  "hero.subtitle2": "Twórz obrazy awatara za darmo. Narzędzie nie odblokowuje natywnych dekoracji Discord ani funkcji Nitro.",
   "hero.getStarted": "Rozpocznij",
   "hero.learnMore": "Dowiedz się więcej →",
   "hero.avatarPresets": "Gotowe awatary",
@@ -303,11 +303,11 @@ export default {
     { "q": "Czym są ozdoby awatara Discord?", "a": "Ozdoby awatara Discord to ulepszenia wizualne pojawiające się wokół Twojego zdjęcia profilowego. Dodają ramki, efekty lub animowane elementy, dzięki którym awatar wyróżnia się na serwerach i w wiadomościach prywatnych." },
     { "q": "Czy te ozdoby są naprawdę darmowe?", "a": "Tak! Nasz generator ozdób Discord jest całkowicie darmowy. Nie potrzebujesz Discord Nitro ani płatnej subskrypcji, aby tworzyć i pobierać niestandardowe ozdoby dla swojego profilu." },
     { "q": "Jak zastosować ozdoby do mojego awatara Discord?", "a": "Po utworzeniu ozdoby pobierz wygenerowany obraz i ustaw go jako zdjęcie profilowe Discord. Ozdoba zostanie osadzona bezpośrednio w obrazie awatara." },
-    { "q": "Czy do korzystania z ozdób potrzebuję Discord Nitro?", "a": "Nie, nie potrzebujesz Nitro! Nasze narzędzie tworzy ozdoby osadzone bezpośrednio w obrazie awatara, więc działają z każdym typem konta Discord." },
+    { "q": "Czy do korzystania z ozdób potrzebuję Discord Nitro?", "a": "Tworzenie obrazu jest darmowe i nie odblokowuje natywnych dekoracji. Animowane awatary wymagają Nitro; w przeciwnym razie użyj nieruchomej klatki." },
     { "q": "Czy mogę dostosować kolory i style ozdób?", "a": "Oczywiście! Nasz generator ozdób oferuje różne opcje personalizacji, w tym różne ramki, kolory, efekty i style animacji dopasowane do Twoich preferencji." },
     { "q": "Czy ozdoby będą działać na Discordzie mobilnym?", "a": "Tak, ponieważ ozdoby są osadzone w obrazie awatara, będą poprawnie wyświetlane na wszystkich platformach Discord, w tym w aplikacjach mobilnych, wersji desktopowej i internetowej." },
     { "q": "Ile ozdób mogę stworzyć?", "a": "Brak limitu! Możesz stworzyć tyle różnych ozdób, ile chcesz. Eksperymentuj z różnymi stylami i zmieniaj ozdobiony awatar kiedy chcesz." },
-    { "q": "Czy ozdoby są animowane?", "a": "Oferujemy zarówno statyczne, jak i animowane opcje ozdób. Animowane ozdoby będą zapętlone i dodadzą dynamiczne efekty wizualne do Twojego profilu Discord." },
+    { "q": "Czy ozdoby są animowane?", "a": "Tworzenie obrazu jest darmowe i nie odblokowuje natywnych dekoracji. Animowane awatary wymagają Nitro; w przeciwnym razie użyj nieruchomej klatki." },
     { "q": "Czy mogę użyć własnych obrazów do ozdób?", "a": "Obecnie nasze narzędzie oferuje starannie wybraną kolekcję wysokiej jakości szablonów ozdób. Pracujemy nad dodaniem funkcji przesyłania własnych obrazów w przyszłych aktualizacjach." },
     { "q": "Czy istnieje limit rozmiaru obrazów awatara?", "a": "Discord wymaga, aby zdjęcia profilowe były mniejsze niż 8 MB i miały co najmniej 128x128 pikseli. Nasze narzędzie automatycznie optymalizuje ozdobiony awatar, aby spełnić wymagania Discord, zachowując jakość." }
   ],

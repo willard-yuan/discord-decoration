@@ -1,10 +1,4 @@
 import { useI18n } from '@/i18n/index.jsx';
-import { avatarsData } from '@/data/avatars.js';
-import { decorationsData } from '@/data/decorations.js';
-
-const decorationCount = decorationsData.reduce((total, group) =>
-  total + group.data.reduce((sum, category) => sum + category.i.length, 0), 0);
-
 export default function ToolFacts() {
   const { lang } = useI18n();
   if (lang !== 'en') return null;
@@ -14,7 +8,7 @@ export default function ToolFacts() {
       <p>Discord Decoration combines an avatar and a decorative frame into an image you can save.
         It does not add items to your Discord account or unlock native decorations or Nitro features.</p>
       <ul className="list-disc pl-6 my-4 space-y-2">
-        <li>{avatarsData.length} avatar presets and {decorationCount} decoration entries in this version’s catalog.</li>
+        <li>{__CATALOG_AVATARS__} avatar presets and {__CATALOG_DECORATIONS__} distinct decorations in this version’s catalog.</li>
         <li>Image uploads accept 4 formats: PNG, JPEG, GIF and WebP.</li>
         <li>Save the composed avatar as an animated GIF, or use the GIF frame extractor when you need a still image.</li>
       </ul>

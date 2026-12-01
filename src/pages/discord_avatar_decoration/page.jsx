@@ -426,7 +426,7 @@ const DiscordAvatarDecoration = () => {
                     <h2 className="text-2xl font-bold text-white">{t('deco.searchTitle')}</h2>
                   </div>
                   <p className="text-gray-400 text-sm font-medium">
-                    {t('deco.searchCount', { count: Object.values(allCategories).flat().length })}
+                    {t('deco.searchCount', { count: __CATALOG_DECORATIONS__ })}
                   </p>
                 </div>
                 <SearchBar 

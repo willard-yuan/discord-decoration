@@ -68,7 +68,7 @@ export default function NewFreeDiscordAvatarDecorationsArticle() {
               We're thrilled to announce that our Discord Avatar Decorations Gallery has been expanded with over 30 brand new, completely free decorations! Whether you're looking to add some personality to your profile or stand out in your favorite Discord servers, these new additions offer something for everyone.
             </p>
             <p className="text-text-secondary text-lg leading-relaxed">
-              All decorations are available instantly - no Nitro subscription required, no hidden fees, just pure customization freedom for your Discord experience.
+              These frames are free to use in image compositions. They do not unlock native Discord decorations. Animated avatar uploads require Nitro; use a still frame if needed.
             </p>
           </div>
 
@@ -167,7 +167,7 @@ export default function NewFreeDiscordAvatarDecorationsArticle() {
               <div>
                 <h3 className="text-xl font-semibold text-text-primary mb-3">⚡ Instant Access</h3>
                 <p className="text-text-secondary">
-                  All new decorations are immediately available in our gallery with one-click download and easy application.
+                  The added frames are available to preview in the gallery and use in the avatar composer.
                 </p>
               </div>
             </div>
@@ -189,7 +189,7 @@ export default function NewFreeDiscordAvatarDecorationsArticle() {
                   <div className="bg-gradient-to-r from-pink-500 to-purple-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">2</div>
                   <div>
                     <h3 className="text-lg font-semibold text-text-primary mb-2">Choose Your Favorite</h3>
-                    <p className="text-text-secondary">Click on any decoration that catches your eye. Each one comes with a preview and instant download option.</p>
+                    <p className="text-text-secondary">Click a frame to preview it, then use the avatar composer to create and save a decorated image.</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">

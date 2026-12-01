@@ -10,7 +10,7 @@ export default function DiscordAvatarDecorationsArticle() {
     // Set meta description
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Transform your Discord profile with stunning avatar decorations without spending a dime on Nitro. Learn how to get free Discord decorations with Discord Decoration.');
+      metaDescription.setAttribute('content', 'Create decorated avatar images for free; native Discord decorations and Nitro features remain separate. Learn how to get free Discord decorations with Discord Decoration.');
     }
 
     // Set meta robots
@@ -47,7 +47,7 @@ export default function DiscordAvatarDecorationsArticle() {
               </span>
             </h1>
             <p className="text-xl text-text-secondary max-w-3xl mx-auto leading-relaxed">
-              Transform your Discord profile with stunning avatar decorations without spending a dime on Nitro
+              Create decorated avatar images for free; native Discord decorations and Nitro features remain separate
             </p>
           </div>
         </div>
@@ -71,10 +71,10 @@ export default function DiscordAvatarDecorationsArticle() {
           {/* Introduction */}
           <div className="bg-surface-high/50 backdrop-blur-sm rounded-2xl p-8 mb-12 border border-border-faint">
             <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              Discord has become the go-to platform for gamers, creators, and communities worldwide. With over 150 million monthly active users, standing out in the crowd has become increasingly important. While Discord offers premium avatar decorations through their Nitro subscription service, not everyone wants to pay $9.99 per month just to customize their profile picture.
+              This guide explains how to combine an avatar and a decorative frame into an image. A composed image is different from a native Discord decoration attached to your account.
             </p>
             <p className="text-text-secondary text-lg leading-relaxed">
-              What if I told you there's a way to get stunning Discord avatar decorations completely free? Enter <a href="/" className="text-primary hover:text-primary/80 underline">Discord Decoration</a>, a revolutionary web application that lets you create and apply custom avatar decorations without any subscription fees.
+              You can create a decorated avatar image for free with <a href="/" className="text-primary hover:text-primary/80 underline">Discord Decoration</a>, an image composition tool. It does not grant native Discord decorations or unlock Nitro features.
             </p>
           </div>
 
@@ -85,7 +85,7 @@ export default function DiscordAvatarDecorationsArticle() {
               The Problem with Discord's Premium Model
             </h2>
             <p className="text-text-secondary text-lg leading-relaxed">
-              Discord's avatar decorations are locked behind their Nitro paywall, making profile customization an expensive luxury. Many users, especially students and casual Discord users, find it hard to justify spending $120 per year just for cosmetic features. This creates a divide between premium and free users, limiting creative expression for millions of Discord enthusiasts.
+              Native decorations are managed separately in Discord. This tool adds a frame to the pixels of your avatar image. Animated avatar uploads require Nitro; export a still frame if your account cannot use an animated avatar.
             </p>
           </div>
 
@@ -179,7 +179,7 @@ export default function DiscordAvatarDecorationsArticle() {
             <div className="mb-8">
               <img
                 src="/discord-avatar-decorations-gallery.webp"
-                alt="Discord Avatar Decorations Gallery - Browse Thousands of Free Decorations"
+                alt="Discord Avatar Decorations Gallery - Preview Decorated Avatar Images"
                 className="w-full h-64 md:h-80 object-cover rounded-xl border border-border-light"
               />
             </div>
@@ -213,7 +213,7 @@ export default function DiscordAvatarDecorationsArticle() {
                 {
                   step: 5,
                   title: "Update Your Discord Profile",
-                  description: "Go to Discord and update your profile picture. Upload your newly decorated avatar and enjoy your premium-looking profile for free!",
+                  description: "Upload the composed image through Change Avatar. Animated avatars require Nitro; use the frame extractor for a still image.",
                   color: "from-warning to-critical"
                 }
               ].map((item, index) => (
@@ -259,7 +259,7 @@ export default function DiscordAvatarDecorationsArticle() {
               Conclusion
             </h2>
             <p className="text-text-secondary text-lg leading-relaxed mb-6">
-              Discord avatar decorations no longer need to be a premium privilege. With <a href="/" className="text-warning hover:text-warning/80 underline font-bold">Discord Decoration</a>, anyone can create stunning, professional-looking decorated avatars without spending money on Nitro subscriptions.
+              To create a decorated avatar image, use <a href="/" className="text-warning hover:text-warning/80 underline font-bold">Discord Decoration</a>. You can compose and export images for free. This does not unlock native decorations, and Discord still controls which avatar formats your account can use.
             </p>
             <p className="text-text-secondary text-lg leading-relaxed mb-6">
               The platform's extensive collection, user-friendly interface, and completely free access make it the ultimate solution for Discord users who want to express their personality through their profile pictures.

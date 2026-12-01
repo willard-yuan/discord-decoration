@@ -18,7 +18,7 @@ export default {
   "hero.titleFree": "Trang Trí Avatar Discord Miễn Phí",
   "hero.subtitle1":
     "Tạo ảnh đại diện tuyệt đẹp cho hồ sơ với các trang trí avatar Discord tùy chỉnh.",
-  "hero.subtitle2": "Sử dụng trang trí Discord miễn phí mà không cần tốn tiền.",
+  "hero.subtitle2": "Tạo ảnh đại diện miễn phí. Công cụ không mở khóa trang trí gốc của Discord hoặc tính năng Nitro.",
   "hero.getStarted": "Bắt đầu",
   "hero.learnMore": "Tìm hiểu thêm →",
   "hero.avatarPresets": "Cài đặt sẵn avatar",
@@ -303,11 +303,11 @@ export default {
     { "q": "Trang trí avatar Discord là gì?", "a": "Trang trí avatar Discord là các cải tiến trực quan xuất hiện xung quanh ảnh đại diện hồ sơ của bạn. Chúng thêm khung, hiệu ứng hoặc các yếu tố động để làm nổi bật avatar của bạn trong máy chủ và tin nhắn trực tiếp." },
     { "q": "Những trang trí này thực sự miễn phí phải không?", "a": "Có! Trình tạo trang trí Discord của chúng tôi hoàn toàn miễn phí để sử dụng. Bạn không cần Discord Nitro hay bất kỳ gói đăng ký trả phí nào để tạo và tải xuống trang trí tùy chỉnh cho hồ sơ của mình." },
     { "q": "Làm thế nào để áp dụng trang trí vào avatar Discord của tôi?", "a": "Sau khi tạo trang trí, hãy tải hình ảnh đã tạo xuống và đặt nó làm ảnh đại diện hồ sơ Discord của bạn. Trang trí sẽ được nhúng trực tiếp vào hình ảnh avatar của bạn." },
-    { "q": "Tôi có cần Discord Nitro để sử dụng các trang trí này không?", "a": "Không, bạn không cần Discord Nitro! Công cụ của chúng tôi tạo ra các trang trí được nhúng trực tiếp vào hình ảnh avatar của bạn, vì vậy chúng hoạt động với mọi loại tài khoản Discord." },
+    { "q": "Tôi có cần Discord Nitro để sử dụng các trang trí này không?", "a": "Tạo ảnh miễn phí không mở khóa trang trí gốc. Ảnh đại diện động cần Nitro; hãy dùng khung hình tĩnh nếu tài khoản không hỗ trợ." },
     { "q": "Tôi có thể tùy chỉnh màu sắc và kiểu dáng trang trí không?", "a": "Chắc chắn rồi! Trình tạo trang trí của chúng tôi cung cấp nhiều tùy chọn tùy chỉnh bao gồm các khung, màu sắc, hiệu ứng và kiểu hoạt hình khác nhau để phù hợp với sở thích cá nhân của bạn." },
     { "q": "Các trang trí có hoạt động trên Discord di động không?", "a": "Có, vì trang trí được nhúng vào hình ảnh avatar của bạn, chúng sẽ hiển thị chính xác trên tất cả các nền tảng Discord bao gồm ứng dụng di động, máy tính để bàn và phiên bản web." },
     { "q": "Tôi có thể tạo bao nhiêu trang trí?", "a": "Không giới hạn! Bạn có thể tạo bao nhiêu trang trí khác nhau tùy thích. Hãy thoải mái thử nghiệm với các phong cách khác nhau và thay đổi avatar đã trang trí bất cứ khi nào bạn muốn." },
-    { "q": "Các trang trí có phải là động không?", "a": "Chúng tôi cung cấp cả tùy chọn trang trí tĩnh và động. Trang trí động sẽ lặp lại liên tục và thêm các hiệu ứng hình ảnh động vào hồ sơ Discord của bạn." },
+    { "q": "Các trang trí có phải là động không?", "a": "Tạo ảnh miễn phí không mở khóa trang trí gốc. Ảnh đại diện động cần Nitro; hãy dùng khung hình tĩnh nếu tài khoản không hỗ trợ." },
     { "q": "Tôi có thể sử dụng hình ảnh của riêng mình cho trang trí không?", "a": "Hiện tại, công cụ của chúng tôi cung cấp một lựa chọn được tuyển chọn các mẫu trang trí chất lượng cao. Chúng tôi đang nỗ lực thêm chức năng tải ảnh tùy chỉnh trong các bản cập nhật trong tương lai." },
     { "q": "Có giới hạn kích thước cho hình ảnh avatar không?", "a": "Discord yêu cầu ảnh hồ sơ dưới 8MB và ít nhất 128x128 pixel. Công cụ của chúng tôi tự động tối ưu hóa avatar đã trang trí của bạn để đáp ứng yêu cầu của Discord trong khi vẫn giữ chất lượng." }
   ],
