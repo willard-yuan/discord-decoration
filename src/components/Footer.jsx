@@ -3,9 +3,9 @@ import { memo } from "preact/compat";
 import { Icons } from "./icons.jsx";
 import { useI18n } from "@/i18n/index.jsx";
 
-const Footer = () => {
+const Footer = ({ showFeaturedBadge = false }) => {
   const currentYear = new Date().getFullYear();
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
 
   // Store hrefs + translation keys; render via t() so the language switch is live.
   const footerSections = {
@@ -229,6 +229,32 @@ const Footer = () => {
               </p>
             </div>
           </div>
+
+          {/* Featured badge - English home page only. Following the SisterSiteNote
+              convention: one nofollow outbound link, no 19 locale copies. The SVG
+              already ships its own dark card + border, so keep it bare. */}
+          {showFeaturedBadge && lang === "en" && (
+            <div className="mt-8 flex items-center justify-center gap-4">
+              <span className="hidden sm:block h-px w-40 bg-gradient-to-r from-transparent to-border-normal" aria-hidden="true" />
+              <a
+                href="https://twelve.tools"
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+                aria-label="Featured on Twelve Tools (opens in a new tab)"
+                className="group inline-flex shrink-0 rounded-lg transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary/60"
+              >
+                <img
+                  src="https://twelve.tools/badge2-dark.svg"
+                  alt="Featured on Twelve Tools"
+                  width="100"
+                  height="30"
+                  decoding="async"
+                  className="block w-[100px] h-[30px] opacity-90 transition-opacity duration-200 group-hover:opacity-100"
+                />
+              </a>
+              <span className="hidden sm:block h-px w-40 bg-gradient-to-l from-transparent to-border-normal" aria-hidden="true" />
+            </div>
+          )}
         </div>
       </div>
 

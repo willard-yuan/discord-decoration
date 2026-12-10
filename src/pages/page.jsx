@@ -827,7 +827,7 @@ const App = ({ ensureLoaded }) => {
       </Suspense>
       <ToolFacts />
       <SisterSiteNote />
-      <Footer />
+      <Footer showFeaturedBadge />
     </DecorationData.Provider>
     </AvatarData.Provider>
   );
