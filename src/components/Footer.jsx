@@ -230,28 +230,50 @@ const Footer = ({ showFeaturedBadge = false }) => {
             </div>
           </div>
 
-          {/* Featured badge - English home page only. Following the SisterSiteNote
-              convention: one nofollow outbound link, no 19 locale copies. The SVG
-              already ships its own dark card + border, so keep it bare. */}
+          {/* Featured badges - English home page only. Following the SisterSiteNote
+              convention: nofollow outbound links, no 19 locale copies. Both badges
+              ship their own card background, so keep them bare and align them on a
+              single row (vertically centered). PeerPush has no official dark badge;
+              invert + hue-rotate(180deg) turns its light card dark while keeping the
+              brand purple (a plain invert would turn it acid green). */}
           {showFeaturedBadge && lang === "en" && (
             <div className="mt-8 flex items-center justify-center gap-4">
               <span className="hidden sm:block h-px w-40 bg-gradient-to-r from-transparent to-border-normal" aria-hidden="true" />
-              <a
-                href="https://twelve.tools"
-                target="_blank"
-                rel="nofollow noopener noreferrer"
-                aria-label="Featured on Twelve Tools (opens in a new tab)"
-                className="group inline-flex shrink-0 rounded-lg transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary/60"
-              >
-                <img
-                  src="https://twelve.tools/badge2-dark.svg"
-                  alt="Featured on Twelve Tools"
-                  width="100"
-                  height="30"
-                  decoding="async"
-                  className="block w-[100px] h-[30px] opacity-90 transition-opacity duration-200 group-hover:opacity-100"
-                />
-              </a>
+              <div className="flex items-center justify-center gap-4">
+                <a
+                  href="https://twelve.tools"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  aria-label="Featured on Twelve Tools (opens in a new tab)"
+                  className="group inline-flex shrink-0 rounded-lg transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary/60"
+                >
+                  <img
+                    src="https://twelve.tools/badge2-dark.svg"
+                    alt="Featured on Twelve Tools"
+                    width="100"
+                    height="30"
+                    decoding="async"
+                    className="block w-[100px] h-[30px] opacity-90 transition-opacity duration-200 group-hover:opacity-100"
+                  />
+                </a>
+                <a
+                  href="https://peerpush.com/p/discord-decorations"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  aria-label="Discord Decorations on PeerPush (opens in a new tab)"
+                  className="group inline-flex shrink-0 rounded-lg transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary/60"
+                >
+                  <img
+                    src="https://peerpush.com/p/discord-decorations/badge.png"
+                    alt="Discord Decorations on PeerPush"
+                    width="100"
+                    height="30"
+                    decoding="async"
+                    style={{ filter: "invert(1) hue-rotate(180deg)" }}
+                    className="block w-[100px] h-[30px] object-contain"
+                  />
+                </a>
+              </div>
               <span className="hidden sm:block h-px w-40 bg-gradient-to-l from-transparent to-border-normal" aria-hidden="true" />
             </div>
           )}
