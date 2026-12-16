@@ -235,7 +235,13 @@ const ExtraLinks = () => {
     {/* Links */}
     <div className="flex flex-col justify-start items-stretch rounded-lg w-full font-medium select-none">
       <p className="font-bold">{t("links.title")}</p>
-      {lang === "en" && <a className="mt-3 p-2 button-outline" href="/decorations/ideas/">Explore decoration pairings →</a>}
+      {lang === "en" && (
+        <nav aria-label="Discord decoration collections" className="mt-3 flex flex-col gap-2 text-sm">
+          <a className="p-2 button-outline" href="/decorations/ideas/">Best Discord Avatar Decorations</a>
+          <a className="p-2 button-outline" href="/decorations/cat-ears/">Cat Ear Discord Decorations</a>
+          <a className="p-2 button-outline" href="/decorations/cute/">Cute Discord Avatar Decorations</a>
+        </nav>
+      )}
       <a
         className="flex justify-start items-center gap-2 mt-3 p-2 button-outline"
         href="/other-tools/"

@@ -35,6 +35,20 @@ export default function DecorationCollection() {
         <a className="collection-use" href={composerUrl(item)} aria-label={`Use ${item.name} pairing`}>Use this pairing <span aria-hidden="true">→</span></a>
       </article>)}
     </section>
+    {collection === collections.ideas && (
+      <section className="collection-guide">
+        <h2>Which frame fits your avatar?</h2>
+        <p>For a close-up portrait, compare <a href="/decorations/cat-ears/">classic cat ears and neon hoodies</a>. Ears leave the cheeks open, while a hood works best with room on both sides.</p>
+        <p>For a simple logo, try <a href="/decorations/cute/">cute bunny and heart decorations</a>. Start with Mochi Bunny for a small accent above the logo or Heartbloom for detail around the edges.</p>
+      </section>
+    )}
+    {collection === collections['cat-ears'] && (
+      <section className="collection-guide">
+        <h2>Christmas and Halloween cat ears</h2>
+        <p>Switch from <a href="#cat_ears">classic ears</a> to <a href="#santa_cat_ears">Holiday Cat Ears</a> for Christmas. The red hat sits lower than the bare ears. Check the space between the brim and your eyes at chat size before saving.</p>
+        <p>For Halloween, compare <a href="#spooky_cat_ears">Spooky Cat Ears</a> with <a href="#spooky_cat_ears_midnight">Midnight</a>. Both previews use the same blue avatar so you can judge the ear colors without changing the face.</p>
+      </section>
+    )}
     <section className="collection-guide"><h2>Make the pairing your own</h2><p>{collection.advice}</p>
       <ol><li>Choose a pairing above to open the composer with both images selected.</li><li>Keep the example avatar, choose another preset, or upload your own image.</li><li>Preview the result, then generate and save your GIF. Use the frame extractor if you need a still image.</li></ol>
       <p>Using an animated avatar in Discord requires Nitro. A composed image is not an account-owned decoration. See the <a href="/how-to-use/">step-by-step guide</a> for the full workflow.</p>

@@ -30,8 +30,8 @@ export const HOME_DESCRIPTIONS = {
 };
 
 export const EN_ONLY_SEO = {
-  "/decorations/ideas": { title: "Discord Avatar Decoration Ideas - Discord Decoration", desc: "Explore 12 curated avatar and frame pairings. Preview each decoration, choose a combination, and customize your avatar image with our free online composer." },
-  "/decorations/cat-ears": { title: "Cat Ear Discord Avatar Decorations - Discord Decoration", desc: "Preview Cat Ears, Neon Cat Hoodie, Cat Onesie and seasonal cat frames. Pick a pairing, then customize and export your avatar image in the free composer." },
+  "/decorations/ideas": { title: "Discord Avatar Decoration Ideas - Discord Decoration", desc: "Explore 12 Discord avatar decoration ideas with tips on color, framing and contrast. Preview each pairing and customize your profile picture for free online." },
+  "/decorations/cat-ears": { title: "Cat Ear Discord Avatar Decorations - Discord Decoration", desc: "Compare Discord cat ears, neon hoodies, Christmas hats and Halloween styles. Preview a pairing, add your own photo and export a free animated profile picture." },
   "/decorations/cute": { title: "Cute Discord Avatar Decorations - Discord Decoration", desc: "Try Berry Bunny, Mochi Bunny, Heartbloom and other cute avatar frames. Preview a pairing, choose your own picture and create a decorated avatar image for free." },
   "/how-to-use": { title: "How to Make a Decorated Discord Avatar - Discord Decoration", desc: "Make a decorated Discord avatar in five steps: choose an image and frame, preview your pairing, export a GIF or still PNG, and apply it to your Discord profile." },
   "/privacy-policy": { title: "Privacy Policy - Discord Avatar Decoration Generator", desc: "Privacy Policy for Discord Avatar Decoration Generator. Learn how we protect your privacy and handle your data when using our free Discord tools." },
