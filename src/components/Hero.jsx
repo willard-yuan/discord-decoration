@@ -197,7 +197,7 @@ const Hero = () => {
 
           {/* ScrollShot Banner */}
           <a 
-            href="https://scrollshot.work"
+            href="https://scrollshot.work/?utm_source=discord-decoration&utm_medium=referral&utm_campaign=cross_promo&utm_content=nav"
             target="_blank"
             rel="noopener noreferrer"
             className="block mt-12 max-w-4xl mx-auto group px-4 sm:px-0"

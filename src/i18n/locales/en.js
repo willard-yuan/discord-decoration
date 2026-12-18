@@ -27,7 +27,7 @@ export default {
   "hero.decorations": "Decorations",
   "hero.forever": "Forever",
   "hero.scrollshotDesc":
-    "Maximize your efficiency. Stop stitching. Start scrolling. The ultimate iOS scrolling screenshot tool.",
+    "Maximize your efficiency. The ultimate iOS long screenshot & scroll capture tool.",
 
   // ---- Home / tool UI (page.jsx) ----
   "home.uploadHeading": "DISCORD AVATAR UPLOAD",
