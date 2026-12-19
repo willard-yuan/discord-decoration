@@ -52,10 +52,17 @@
     <!-- AdSense inserts #google_vignette into the URL for interstitial ads. Without
          excluding the hash Umami records it as a separate "page" (1.5k/90d of noise). -->
     <script defer src="https://cloud.umami.is/script.js" data-website-id="4fc2bd04-31b4-4ad6-b4e7-9200d4ea6caa" data-exclude-hash="true"></script>
-    <!-- Facet (self-hosted). Dual-write migration period: keep Umami above until
-         dashboards are reconciled. This script assigns window.umami = { track },
-         so use window.facet.track() for any new manual events. -->
-    <script defer src="https://uv.yongyuan.name/script.js" data-site-id="3c0d36d4-0490-490a-8bb9-42ea2de940b5"></script>
+
+    <!-- Microsoft Clarity -->
+    <!-- Inline bootstrap queues calls before the async tag loads. seo.mjs keeps
+         ordinary head scripts intact, so this propagates to every prerendered route. -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "tpsbfy9d6o");
+    </script>
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="discord decorations, discord avatar decorations, free discord decorations, custom discord decorations." />
